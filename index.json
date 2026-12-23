@@ -42,8 +42,8 @@
       "size": 1654815,
       "sha256": "49984c98f599a45dc6d66f732dcc131f16b4ade5cabc05261c621df8a0b85ad0",
       "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/capy",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "hoot",
@@ -85,8 +85,8 @@
       "size": 1975646,
       "sha256": "e4a01a23a8d3db428a20d35e69b974e2cfce5123651692d796a1f0fc584f574f",
       "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/hoot",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "inky",
@@ -127,14 +127,14 @@
       "size": 2296205,
       "sha256": "875d06939fa7085bf95eba08e40015df233f4d4e6e8031360a742ad1e60e40f8",
       "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/inky",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "mochi",
       "name": "Mochi",
-      "version": "1.0.0",
-      "description": "A soft pixel-art cat that wags its tail while idle, purrs through long tasks, curls up to sleep, and perks up when an agent finishes.",
+      "version": "1.1.0",
+      "description": "A cozy high-detail 64x64 cream calico kitten with 22 animations, laptop coding mode, fish treats, yarn ball play, roaming walk, and expressive reactions.",
       "authors": [
         {
           "name": "Intelli AI"
@@ -143,30 +143,34 @@
       "license": "MIT",
       "tags": [
         "cat",
-        "cute",
+        "kitten",
         "pixel",
-        "cozy"
+        "cozy",
+        "calico"
       ],
       "emoji": "🐱",
       "pixel_art": true,
-      "animations": 7,
-      "frames": 16,
+      "animations": 22,
+      "frames": 136,
       "states": [
         "attention",
         "error",
         "idle",
+        "juggling",
         "notification",
         "sleeping",
+        "sweeping",
         "thinking",
+        "waking",
         "working"
       ],
       "preview": "previews/mochi.png",
       "zip": "dist/mochi.zip",
-      "size": 4195,
-      "sha256": "2fa9ebebf180ded09957bff0c8c6e7387fa0883a15d50d382f9488d340e026f1",
-      "source": "https://github.com/spidertox/Intelli-pets",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "size": 57189,
+      "sha256": "4fcbc67ebebf6e3a919860f72ea7110710749c410185931480b36b653bc46530",
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/mochi",
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "nibble",
@@ -208,8 +212,8 @@
       "size": 1784897,
       "sha256": "575d5bc6357a03008d78b60c90cd4b7d78ee1737f1f6db8b4a3a30208b3c5b4c",
       "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/nibble",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "nova",
@@ -246,8 +250,8 @@
       "size": 4386,
       "sha256": "9110b1fc02daaf501d6573202384b8a5b78252559a9367111fed542e812e7f08",
       "source": "https://github.com/spidertox/Intelli-pets",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "pip",
@@ -288,8 +292,8 @@
       "size": 1978751,
       "sha256": "a6f092bb56dd25e3974f0360f89371a2304f021005b215cb5539b21b3494df25",
       "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/pip",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "spark",
@@ -326,8 +330,8 @@
       "size": 4172,
       "sha256": "426be2e5fc0d4f6bf573d14b677238404b643378ccd2ef1de529fe147d1ec167",
       "source": "https://github.com/spidertox/Intelli-pets",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     },
     {
       "id": "sprout",
@@ -368,8 +372,8 @@
       "size": 2134030,
       "sha256": "975bb4c2f6e2e12aa2674b656d0bf80a7f0986c7e1650a6e722abfaa504dcb40",
       "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/sprout",
-      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
-      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
+      "commit": "80a68958db6b074a135485aa47a850e32826de22",
+      "preview_commit": "80a68958db6b074a135485aa47a850e32826de22"
     }
   ]
 }
