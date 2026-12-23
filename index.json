@@ -1,0 +1,120 @@
+{
+  "format": "intelli-pet-index",
+  "format_version": 1,
+  "pets": [
+    {
+      "id": "mochi",
+      "name": "Mochi",
+      "version": "1.0.0",
+      "description": "A soft pixel-art cat that wags its tail while idle, purrs through long tasks, curls up to sleep, and perks up when an agent finishes.",
+      "authors": [
+        {
+          "name": "Intelli AI"
+        }
+      ],
+      "license": "MIT",
+      "tags": [
+        "cat",
+        "cute",
+        "pixel",
+        "cozy"
+      ],
+      "emoji": "🐱",
+      "pixel_art": true,
+      "animations": 7,
+      "frames": 16,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "notification",
+        "sleeping",
+        "thinking",
+        "working"
+      ],
+      "preview": "previews/mochi.png",
+      "zip": "dist/mochi.zip",
+      "size": 4195,
+      "sha256": "2fa9ebebf180ded09957bff0c8c6e7387fa0883a15d50d382f9488d340e026f1",
+      "source": "https://github.com/spidertox/Intelli-pets",
+      "commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc",
+      "preview_commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "version": "1.0.0",
+      "description": "A tiny glowing bot styled in Intelli Deep Navy & cyan. Blinks while idle, sparks while working, and flashes amber when a chat needs you.",
+      "authors": [
+        {
+          "name": "Intelli AI"
+        }
+      ],
+      "license": "MIT",
+      "tags": [
+        "bot",
+        "pixel",
+        "intelli",
+        "minimal"
+      ],
+      "emoji": "🤖",
+      "pixel_art": true,
+      "animations": 7,
+      "frames": 16,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "notification",
+        "sleeping",
+        "thinking",
+        "working"
+      ],
+      "preview": "previews/pip.png",
+      "zip": "dist/pip.zip",
+      "size": 4386,
+      "sha256": "a4e480819fff82462fa16ce45655b82b1fd6178e193d615f7ce193976b866dc3",
+      "source": "https://github.com/spidertox/Intelli-pets",
+      "commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc",
+      "preview_commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc"
+    },
+    {
+      "id": "spark",
+      "name": "Spark",
+      "version": "1.0.0",
+      "description": "A golden floating starlight sprite with orbiting sparkles. Shifts to cyan while agents run tools and dims warmly while resting.",
+      "authors": [
+        {
+          "name": "Intelli AI"
+        }
+      ],
+      "license": "MIT",
+      "tags": [
+        "star",
+        "sparkle",
+        "pixel",
+        "bright"
+      ],
+      "emoji": "✨",
+      "pixel_art": true,
+      "animations": 7,
+      "frames": 16,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "notification",
+        "sleeping",
+        "thinking",
+        "working"
+      ],
+      "preview": "previews/spark.png",
+      "zip": "dist/spark.zip",
+      "size": 4172,
+      "sha256": "426be2e5fc0d4f6bf573d14b677238404b643378ccd2ef1de529fe147d1ec167",
+      "source": "https://github.com/spidertox/Intelli-pets",
+      "commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc",
+      "preview_commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc"
+    }
+  ]
+}
