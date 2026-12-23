@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "id": "mochi",
+  "name": "Mochi",
+  "version": "1.0.0",
+  "author": "Intelli AI",
+  "license": "MIT",
+  "source": "https://github.com/spidertox/Intelli-pets",
+  "pixelArt": true,
+  "scale": 1,
+  "canvas": {
+    "w": 32,
+    "h": 32
+  },
+  "anchor": {
+    "x": 16,
+    "baseline": 29
+  },
+  "contentBox": {
+    "x": 5,
+    "y": 4,
+    "w": 22,
+    "h": 25
+  },
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 450
+        },
+        {
+          "i": 1,
+          "ms": 420
+        },
+        {
+          "i": 2,
+          "ms": 140
+        },
+        {
+          "i": 3,
+          "ms": 480
+        }
+      ],
+      "loop": true
+    },
+    "thinking": {
+      "sheet": "thinking.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 340
+        },
+        {
+          "i": 1,
+          "ms": 340
+        }
+      ],
+      "loop": true
+    },
+    "working": {
+      "sheet": "working.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 190
+        },
+        {
+          "i": 1,
+          "ms": 190
+        }
+      ],
+      "loop": true
+    },
+    "notification": {
+      "sheet": "notification.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 240
+        },
+        {
+          "i": 1,
+          "ms": 240
+        }
+      ],
+      "loop": true
+    },
+    "attention": {
+      "sheet": "attention.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 280
+        },
+        {
+          "i": 1,
+          "ms": 280
+        }
+      ],
+      "loop": false
+    },
+    "sleeping": {
+      "sheet": "sleeping.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 700
+        },
+        {
+          "i": 1,
+          "ms": 700
+        }
+      ],
+      "loop": true
+    },
+    "error": {
+      "sheet": "error.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 230
+        },
+        {
+          "i": 1,
+          "ms": 230
+        }
+      ],
+      "loop": false
+    }
+  },
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "working": [
+      "working"
+    ],
+    "notification": [
+      "notification"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "sleeping": [
+      "sleeping"
+    ],
+    "error": [
+      "error"
+    ]
+  },
+  "intelli": {
+    "version": 1,
+    "emoji": "🐱",
+    "tag": "Cozy cream cat who watches your chats",
+    "about": "A soft pixel-art cat that wags its tail while idle, purrs through long tasks, curls up to sleep, and perks up when an agent finishes.",
+    "treat": "🐟",
+    "lines": {
+      "hello": [
+        "Mrrp! Hi there.",
+        "Mochi is watching."
+      ],
+      "work": [
+        "Tip-tap on the keys…",
+        "Purring along…"
+      ],
+      "done": [
+        "Purr! All done.",
+        "Treat time?"
+      ],
+      "waiting": [
+        "{chat} wants you!"
+      ],
+      "name": [
+        "I'm Mochi!"
+      ]
+    }
+  },
+  "store": {
+    "description": "A soft pixel-art cat that wags its tail while idle, purrs through long tasks, curls up to sleep, and perks up when an agent finishes.",
+    "tags": [
+      "cat",
+      "cute",
+      "pixel",
+      "cozy"
+    ]
+  }
+}

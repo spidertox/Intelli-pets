@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "id": "spark",
+  "name": "Spark",
+  "version": "1.0.0",
+  "author": "Intelli AI",
+  "license": "MIT",
+  "source": "https://github.com/spidertox/Intelli-pets",
+  "pixelArt": true,
+  "scale": 1,
+  "canvas": {
+    "w": 32,
+    "h": 32
+  },
+  "anchor": {
+    "x": 16,
+    "baseline": 29
+  },
+  "contentBox": {
+    "x": 5,
+    "y": 4,
+    "w": 22,
+    "h": 25
+  },
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 400
+        },
+        {
+          "i": 1,
+          "ms": 400
+        },
+        {
+          "i": 2,
+          "ms": 140
+        },
+        {
+          "i": 3,
+          "ms": 420
+        }
+      ],
+      "loop": true
+    },
+    "thinking": {
+      "sheet": "thinking.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 300
+        },
+        {
+          "i": 1,
+          "ms": 300
+        }
+      ],
+      "loop": true
+    },
+    "working": {
+      "sheet": "working.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 150
+        },
+        {
+          "i": 1,
+          "ms": 150
+        }
+      ],
+      "loop": true
+    },
+    "notification": {
+      "sheet": "notification.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 220
+        }
+      ],
+      "loop": true
+    },
+    "attention": {
+      "sheet": "attention.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 240
+        },
+        {
+          "i": 1,
+          "ms": 240
+        }
+      ],
+      "loop": false
+    },
+    "sleeping": {
+      "sheet": "sleeping.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 700
+        },
+        {
+          "i": 1,
+          "ms": 700
+        }
+      ],
+      "loop": true
+    },
+    "error": {
+      "sheet": "error.png",
+      "frameW": 32,
+      "frameH": 32,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 220
+        }
+      ],
+      "loop": false
+    }
+  },
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "working": [
+      "working"
+    ],
+    "notification": [
+      "notification"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "sleeping": [
+      "sleeping"
+    ],
+    "error": [
+      "error"
+    ]
+  },
+  "intelli": {
+    "version": 1,
+    "emoji": "✨",
+    "tag": "Bright little starlight spirit",
+    "about": "A golden floating starlight sprite with orbiting sparkles. Shifts to cyan while agents run tools and dims warmly while resting.",
+    "treat": "🌟",
+    "lines": {
+      "hello": [
+        "Shine on!",
+        "Ready to light the way."
+      ],
+      "work": [
+        "Sparking ideas…",
+        "Moving fast!"
+      ],
+      "done": [
+        "Ta-da!",
+        "Shining bright!"
+      ],
+      "waiting": [
+        "Hey! {chat} is waiting."
+      ],
+      "name": [
+        "I'm Spark!"
+      ]
+    }
+  },
+  "store": {
+    "description": "A golden floating starlight sprite with orbiting sparkles. Shifts to cyan while agents run tools and dims warmly while resting.",
+    "tags": [
+      "star",
+      "sparkle",
+      "pixel",
+      "bright"
+    ]
+  }
+}
