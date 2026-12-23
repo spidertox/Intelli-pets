@@ -3,6 +3,128 @@
   "format_version": 1,
   "pets": [
     {
+      "id": "capy",
+      "name": "Capy",
+      "version": "1.0.0",
+      "description": "A very calm capybara with sleepy, content eyes. Nothing rattles it: it types slowly, finishes everything, and relaxes in a steaming little hot-spring tub with a towel on its head.",
+      "authors": [
+        {
+          "name": "SantoshKurmi",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "capybara",
+        "calm",
+        "cute",
+        "chill",
+        "animal"
+      ],
+      "emoji": "🦫",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 224,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "preview": "previews/capy.png",
+      "zip": "dist/capy.zip",
+      "size": 1654815,
+      "sha256": "49984c98f599a45dc6d66f732dcc131f16b4ade5cabc05261c621df8a0b85ad0",
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/capy"
+    },
+    {
+      "id": "hoot",
+      "name": "Hoot",
+      "version": "1.0.0",
+      "description": "A small scholarly owl in round glasses. Reads every line, takes notes and reviews your code, then spins its head all the way round when it's proud of the work.",
+      "authors": [
+        {
+          "name": "SantoshKurmi",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "owl",
+        "bird",
+        "cute",
+        "scholar",
+        "glasses"
+      ],
+      "emoji": "🦉",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 224,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "preview": "previews/hoot.png",
+      "zip": "dist/hoot.zip",
+      "size": 1975646,
+      "sha256": "e4a01a23a8d3db428a20d35e69b974e2cfce5123651692d796a1f0fc584f574f",
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/hoot"
+    },
+    {
+      "id": "inky",
+      "name": "Inky",
+      "version": "1.0.0",
+      "description": "A small, friendly octopus with freckles who codes with many arms at once, juggles tiny screens and puffs a cute ink cloud when it's excited. Loves shrimp!",
+      "authors": [
+        {
+          "name": "SantoshKurmi",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "octopus",
+        "sea",
+        "cute",
+        "coding"
+      ],
+      "emoji": "🐙",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 204,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "preview": "previews/inky.png",
+      "zip": "dist/inky.zip",
+      "size": 2296205,
+      "sha256": "875d06939fa7085bf95eba08e40015df233f4d4e6e8031360a742ad1e60e40f8",
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/inky"
+    },
+    {
       "id": "mochi",
       "name": "Mochi",
       "version": "1.0.0",
@@ -36,13 +158,52 @@
       "zip": "dist/mochi.zip",
       "size": 4195,
       "sha256": "2fa9ebebf180ded09957bff0c8c6e7387fa0883a15d50d382f9488d340e026f1",
-      "source": "https://github.com/spidertox/Intelli-pets",
-      "commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc",
-      "preview_commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc"
+      "source": "https://github.com/spidertox/Intelli-pets"
     },
     {
-      "id": "pip",
-      "name": "Pip",
+      "id": "nibble",
+      "name": "Nibble",
+      "version": "1.0.0",
+      "description": "An energetic golden hamster with chubby cheeks that puff up when stuffed. Always busy, always nibbling, and happiest when sprinting in its tiny wheel.",
+      "authors": [
+        {
+          "name": "SantoshKurmi",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "hamster",
+        "cute",
+        "energetic",
+        "rodent",
+        "animal"
+      ],
+      "emoji": "🐹",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 224,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "preview": "previews/nibble.png",
+      "zip": "dist/nibble.zip",
+      "size": 1784897,
+      "sha256": "575d5bc6357a03008d78b60c90cd4b7d78ee1737f1f6db8b4a3a30208b3c5b4c",
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/nibble"
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
       "version": "1.0.0",
       "description": "A tiny glowing bot styled in Intelli Deep Navy & cyan. Blinks while idle, sparks while working, and flashes amber when a chat needs you.",
       "authors": [
@@ -70,13 +231,51 @@
         "thinking",
         "working"
       ],
+      "preview": "previews/nova.png",
+      "zip": "dist/nova.zip",
+      "size": 4386,
+      "sha256": "9110b1fc02daaf501d6573202384b8a5b78252559a9367111fed542e812e7f08",
+      "source": "https://github.com/spidertox/Intelli-pets"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "version": "1.0.0",
+      "description": "A round, fluffy penguin chick that waddles across your screen, types with tiny flippers and does a belly slide when it's happy. Feed it a fish!",
+      "authors": [
+        {
+          "name": "SantoshKurmi",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "penguin",
+        "bird",
+        "cute",
+        "winter"
+      ],
+      "emoji": "🐧",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 206,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
       "preview": "previews/pip.png",
       "zip": "dist/pip.zip",
-      "size": 4386,
-      "sha256": "a4e480819fff82462fa16ce45655b82b1fd6178e193d615f7ce193976b866dc3",
-      "source": "https://github.com/spidertox/Intelli-pets",
-      "commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc",
-      "preview_commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc"
+      "size": 1978751,
+      "sha256": "a6f092bb56dd25e3974f0360f89371a2304f021005b215cb5539b21b3494df25",
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/pip"
     },
     {
       "id": "spark",
@@ -112,9 +311,47 @@
       "zip": "dist/spark.zip",
       "size": 4172,
       "sha256": "426be2e5fc0d4f6bf573d14b677238404b643378ccd2ef1de529fe147d1ec167",
-      "source": "https://github.com/spidertox/Intelli-pets",
-      "commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc",
-      "preview_commit": "511f0d5361294b8441e8c89e5c2b091935b96fdc"
+      "source": "https://github.com/spidertox/Intelli-pets"
+    },
+    {
+      "id": "sprout",
+      "name": "Sprout",
+      "version": "1.0.0",
+      "description": "A little seedling living in a terracotta pot. Its two leaves show how it feels: perky when happy, folded when sleepy, wilted when something breaks. Water it and watch it bloom!",
+      "authors": [
+        {
+          "name": "SantoshKurmi",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "plant",
+        "garden",
+        "cute",
+        "pot"
+      ],
+      "emoji": "🌱",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 206,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "preview": "previews/sprout.png",
+      "zip": "dist/sprout.zip",
+      "size": 2134030,
+      "sha256": "975bb4c2f6e2e12aa2674b656d0bf80a7f0986c7e1650a6e722abfaa504dcb40",
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/sprout"
     }
   ]
 }

@@ -55,7 +55,7 @@ def main() -> None:
             "name": pack["name"],
             "version": pack.get("version", "1.0.0"),
             "description": store_meta.get("description") or ext.get("about", ""),
-            "authors": [{"name": pack.get("author", "Intelli AI")}],
+            "authors": store_meta.get("authors") or [{"name": pack.get("author", "Intelli AI")}],
             "license": pack.get("license", "MIT"),
             "tags": store_meta.get("tags", []),
             "emoji": ext.get("emoji", ""),
