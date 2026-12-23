@@ -41,7 +41,9 @@
       "zip": "dist/capy.zip",
       "size": 1654815,
       "sha256": "49984c98f599a45dc6d66f732dcc131f16b4ade5cabc05261c621df8a0b85ad0",
-      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/capy"
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/capy",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "hoot",
@@ -82,7 +84,9 @@
       "zip": "dist/hoot.zip",
       "size": 1975646,
       "sha256": "e4a01a23a8d3db428a20d35e69b974e2cfce5123651692d796a1f0fc584f574f",
-      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/hoot"
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/hoot",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "inky",
@@ -122,7 +126,9 @@
       "zip": "dist/inky.zip",
       "size": 2296205,
       "sha256": "875d06939fa7085bf95eba08e40015df233f4d4e6e8031360a742ad1e60e40f8",
-      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/inky"
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/inky",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "mochi",
@@ -158,7 +164,9 @@
       "zip": "dist/mochi.zip",
       "size": 4195,
       "sha256": "2fa9ebebf180ded09957bff0c8c6e7387fa0883a15d50d382f9488d340e026f1",
-      "source": "https://github.com/spidertox/Intelli-pets"
+      "source": "https://github.com/spidertox/Intelli-pets",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "nibble",
@@ -199,7 +207,9 @@
       "zip": "dist/nibble.zip",
       "size": 1784897,
       "sha256": "575d5bc6357a03008d78b60c90cd4b7d78ee1737f1f6db8b4a3a30208b3c5b4c",
-      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/nibble"
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/nibble",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "nova",
@@ -235,7 +245,9 @@
       "zip": "dist/nova.zip",
       "size": 4386,
       "sha256": "9110b1fc02daaf501d6573202384b8a5b78252559a9367111fed542e812e7f08",
-      "source": "https://github.com/spidertox/Intelli-pets"
+      "source": "https://github.com/spidertox/Intelli-pets",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "pip",
@@ -275,7 +287,9 @@
       "zip": "dist/pip.zip",
       "size": 1978751,
       "sha256": "a6f092bb56dd25e3974f0360f89371a2304f021005b215cb5539b21b3494df25",
-      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/pip"
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/pip",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "spark",
@@ -311,7 +325,9 @@
       "zip": "dist/spark.zip",
       "size": 4172,
       "sha256": "426be2e5fc0d4f6bf573d14b677238404b643378ccd2ef1de529fe147d1ec167",
-      "source": "https://github.com/spidertox/Intelli-pets"
+      "source": "https://github.com/spidertox/Intelli-pets",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     },
     {
       "id": "sprout",
@@ -351,7 +367,9 @@
       "zip": "dist/sprout.zip",
       "size": 2134030,
       "sha256": "975bb4c2f6e2e12aa2674b656d0bf80a7f0986c7e1650a6e722abfaa504dcb40",
-      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/sprout"
+      "source": "https://github.com/spidertox/Intelli-pets/tree/main/pets/sprout",
+      "commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd",
+      "preview_commit": "9f9ca4b5b5224e4e1e8bba9f5e7e39b7e134b8fd"
     }
   ]
 }
